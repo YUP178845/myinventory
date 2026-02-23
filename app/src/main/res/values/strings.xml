@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyInventory</string>
+    <string name="label_product_name">ชื่อสินค้า</string>
+    <string name="label_price">ราคา (บาท)</string>
+    <string name="label_quantity">จำนวน</string>
+    <string name="hint_product_name">กรอกชื่อสินค้า</string>
+    <string name="hint_price">กรอกราคา</string>
+    <string name="hint_quantity">กรอกจำนวน</string>
+    <string name="btn_save">บันทึก</string>
+</resources>
