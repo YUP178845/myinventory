@@ -21,6 +21,13 @@
             </intent-filter>
         </activity>
 
+        <activity
+            android:name=".AddEditProductActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity"
+            android:windowSoftInputMode="adjustResize"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+
     </application>
 
 </manifest>

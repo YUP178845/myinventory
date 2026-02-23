@@ -1,4 +1,4 @@
-package com.soponivtk. q
+package com.soponivtk.myinventory
 
 import android.content.ContentValues
 import android.content.Context
